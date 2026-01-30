@@ -1,16 +1,20 @@
-# BlueArchive-style Logo Generator
+# 蔚藍檔案風格 Logo 生成器
 
-A logo generator using canvas & Vanilla js.
+使用 canvas & Vanilla js 的 Logo 生成器。
 > Forked from [nulla2011/Bluearchive-logo](https://github.com/nulla2011/Bluearchive-logo)
 
-## Used Fonts
+## 字型
 
 * [RoG2サンセリフStd B](https://www.morisawa.co.jp/fonts/specimen/1646) (Modded)
 
 * [Wêlai Glow Sans Heavy](https://github.com/welai/glow-sans)
 
-## Todo
+## 支援語言
 
-* Support Hangul
+* 日文
 
-* Slice font
+* 中文
+
+## 新增功能
+
+* 輸出畫質改為4K
